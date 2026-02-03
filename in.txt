@@ -1,0 +1,8 @@
+This will print the message "Hello, World!" to the console.
+
+## Extending the Script
+The "Hello, World!" script is designed to be easily extensible. You can add new features, such as accepting user input and printing a personalized greeting, by modifying the `src/hello_world.py` file.
+
+For example, to add a feature to accept a name and print a personalized greeting:
+
+1. Update the `main()` function in `src/hello_world.py`:
